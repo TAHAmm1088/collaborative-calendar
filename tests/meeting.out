@@ -1,0 +1,13 @@
+OK
+OK
+OK
+OK
+OK
+OK
+1: "Hello"  1404/04/04  12 _ 13
+OK
+join_event "Hello" on 1404/04/04 from 12 to 13 hosted by "taha": "World"
+Overlap
+OK
+OK
+join_event "Hello" on 1404/04/04 from 12 to 13 hosted by "taha": "World"

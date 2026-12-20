@@ -1,0 +1,9 @@
+OK
+OK
+OK
+Overlap
+OK
+periodic_event "Class" on 1404/04/04 from 4 for 1 hours Daily: "AP"
+event "Quiz" on 1404/04/04 from 9 for 1 hours: 
+task "Boo" on 1404/04/04 at 15: "Doo"
+periodic_event "Class" on 1404/04/05 from 4 for 1 hours Daily: "AP"

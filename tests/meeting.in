@@ -1,0 +1,13 @@
+POST signup ? username "ali" password "abc"
+POST logout ?
+POST signup ? username "taha" password "abc"
+POST join_event ? guests "ali" date 1404/04/04 start_time 12 end_time 13 title "Hello" description "World"
+POST logout ?
+POST login ? username "ali" password "abc"
+GET join_event ?
+POST confirm_join_event ? invitation_id 1
+GET report ? from 1404/04/01 to 1404/04/09
+POST event ? date 1404/04/04 start_time 12 duration 1 title "Quiz"
+POST logout ?
+POST login ? username "taha" password "abc"
+GET report ? from 1404/04/01 to 1404/04/09

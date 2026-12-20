@@ -1,0 +1,6 @@
+POST signup ? username "sam" password "demo"
+POST task ? date 1404/04/04 time 15 title "Boo" description "Doo"
+POST event ? date 1404/04/04 start_time 9 duration 1 title "Quiz"
+POST event ? date 1404/04/04 start_time 9 duration 1 title "Conflict"
+POST periodic_event ? start_date 1404/04/04 end_date 1404/04/05 start_time 4 duration 1 type Daily title "Class" description "AP"
+GET report ? from 1404/04/01 to 1404/04/09
