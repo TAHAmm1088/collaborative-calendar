@@ -1,0 +1,4 @@
+/calendar
+*.exe
+*.o
+/build/
